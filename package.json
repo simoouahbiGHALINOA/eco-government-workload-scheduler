@@ -1,5 +1,5 @@
 {
-  "name": "eco-government-workload-scheduler",
+  "name": "@eco/government-workload-scheduler",
   "private": true,
   "version": "1.0.0",
   "license": "MIT",
